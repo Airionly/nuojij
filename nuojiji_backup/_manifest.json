@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "timestamp": 1797946619234,
+  "timestamp": 1797990001407,
   "appVersion": "",
   "source": "auto",
   "device": "app-android",
@@ -261,7 +261,7 @@
     "_migration": true
   },
   "complete": true,
-  "lastCompleteAt": 1797946619234,
+  "lastCompleteAt": 1797990001407,
   "secretsIncluded": false,
   "inProgress": false,
   "files": {
@@ -280,10 +280,10 @@
       "gz": false,
       "b": "0e8c124f69ba3ae8698db2485a8d5bb23400809d"
     },
-    "globalSettings_chunk_1.json": {
-      "h": "g:8eb626869715d57b0fe6e5030f834f8c9bf7f91f",
+    "_localStorage.json": {
+      "h": "g:ccf567763e074b52b08580221754e20c1fee27a2",
       "gz": false,
-      "b": "8eb626869715d57b0fe6e5030f834f8c9bf7f91f"
+      "b": "ccf567763e074b52b08580221754e20c1fee27a2"
     },
     "stickers_chunk_0.json": {
       "h": "g:bf8a3b668288e20549eff45069f8f95df8b17b62",
@@ -305,10 +305,10 @@
       "gz": false,
       "b": "4cf269f97fdeb48ff6a424af5048f55280840f58"
     },
-    "_localStorage.json": {
-      "h": "g:8bd3d51efda19ec4245b130d949e0d2802109520",
+    "globalSettings_chunk_0.json": {
+      "h": "g:955bab6c07b0b08e19ff1fd2dc8bf22eb264078d",
       "gz": false,
-      "b": "8bd3d51efda19ec4245b130d949e0d2802109520"
+      "b": "955bab6c07b0b08e19ff1fd2dc8bf22eb264078d"
     },
     "userPosts.json": {
       "h": "g:b66965acdcc2bc9aa02b5dc82c86d57ccdf37f61",
@@ -390,6 +390,16 @@
       "gz": false,
       "b": "682a8ec4eef66262eb9778a8c57d3b429d1ee303"
     },
+    "userState.json": {
+      "h": "g:9c303ddf067361b1d1f79e3a447cb5c74fff1cfd",
+      "gz": false,
+      "b": "9c303ddf067361b1d1f79e3a447cb5c74fff1cfd"
+    },
+    "globalSettings_chunk_1.json": {
+      "h": "g:252a8aea041027f594b88304c2658981d74c65bf",
+      "gz": false,
+      "b": "252a8aea041027f594b88304c2658981d74c65bf"
+    },
     "tmSessions_chunk_3.json": {
       "h": "g:9e505201aeb51f9a6006fb72c781e711b5197ed3",
       "gz": false,
@@ -399,11 +409,6 @@
       "h": "g:9b802c014534ee2975d5173ac3bac7c9441efb86",
       "gz": false,
       "b": "9b802c014534ee2975d5173ac3bac7c9441efb86"
-    },
-    "tmSessions_chunk_5.json": {
-      "h": "g:98d660051b5a1ce62e67e73de742b60a31cd77e9",
-      "gz": false,
-      "b": "98d660051b5a1ce62e67e73de742b60a31cd77e9"
     },
     "tmStories_chunk_0.json": {
       "h": "g:4e282ac2b44085e090693f78603554c92865ba79",
@@ -415,15 +420,15 @@
       "gz": false,
       "b": "3c8beb976e73fb0573bf92594075a632cc1efc86"
     },
+    "tmSessions_chunk_5.json": {
+      "h": "g:19b7a05c128379690a859022ca2b52e49fc5ad0d",
+      "gz": false,
+      "b": "19b7a05c128379690a859022ca2b52e49fc5ad0d"
+    },
     "tmStories_chunk_2.json": {
       "h": "g:6665007ef4ccd14b9c2d76a4a966a890f9ebf910",
       "gz": false,
       "b": "6665007ef4ccd14b9c2d76a4a966a890f9ebf910"
-    },
-    "userState.json": {
-      "h": "g:31ef536fbe17459c3a2096523af312bbd07539f1",
-      "gz": false,
-      "b": "31ef536fbe17459c3a2096523af312bbd07539f1"
     },
     "tmStories_chunk_3.json": {
       "h": "g:a1a17dd7ec55d36913d594e53f0b75ea3ec540ad",
@@ -449,11 +454,6 @@
       "h": "g:5645f8e233578b0bd016abba258f7cce596228d5",
       "gz": false,
       "b": "5645f8e233578b0bd016abba258f7cce596228d5"
-    },
-    "tmStories_chunk_8.json": {
-      "h": "g:73ea8234d4ad7360e477fc4f9bda214558190193",
-      "gz": false,
-      "b": "73ea8234d4ad7360e477fc4f9bda214558190193"
     },
     "multiSceneSessions.json": {
       "h": "g:8008355213d02f288556c63f0d77961fb86e04a1",
@@ -644,11 +644,6 @@
       "h": "g:2fa8754130bedb59f70b0b8852f41dc4a0bffdd1",
       "gz": false,
       "b": "2fa8754130bedb59f70b0b8852f41dc4a0bffdd1"
-    },
-    "globalSettings_chunk_0.json": {
-      "h": "g:c23915ab70a7b17d3fae19bdb5ab8b7f4e639c00",
-      "gz": false,
-      "b": "c23915ab70a7b17d3fae19bdb5ab8b7f4e639c00"
     },
     "xinshengRounds.json": {
       "h": "g:a0ad3e251b431068cb32ebabc5fd9bb8cccc20aa",
@@ -1369,6 +1364,11 @@
       "h": "g:45573da47f86054d75b762978fc6e672fbd849fb",
       "gz": false,
       "b": "45573da47f86054d75b762978fc6e672fbd849fb"
+    },
+    "tmStories_chunk_8.json": {
+      "h": "g:7b5951be5d87532d83a1b01f73972f5b4ccc46ba",
+      "gz": false,
+      "b": "7b5951be5d87532d83a1b01f73972f5b4ccc46ba"
     }
   }
 }
